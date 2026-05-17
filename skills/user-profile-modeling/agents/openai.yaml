@@ -1,0 +1,6 @@
+interface:
+  display_name: "User Profile Modeling"
+  short_description: "Tune pace and handoff"
+  default_prompt: "Use $user-profile-modeling to tune the collaboration pace, explanation depth, and handoff for this user."
+policy:
+  allow_implicit_invocation: true

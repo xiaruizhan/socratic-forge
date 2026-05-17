@@ -1,0 +1,6 @@
+interface:
+  display_name: "Socratic Co-Learning"
+  short_description: "Finish tasks without black boxes"
+  default_prompt: "Use $socratic-co-learning to help me finish this task while keeping me oriented, in control of key decisions, and learning only what I need next."
+policy:
+  allow_implicit_invocation: true

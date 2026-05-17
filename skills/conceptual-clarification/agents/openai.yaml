@@ -1,0 +1,6 @@
+interface:
+  display_name: "Conceptual Clarification"
+  short_description: "Stabilize meaning before reasoning"
+  default_prompt: "Use $conceptual-clarification to clarify the key concepts before we continue."
+policy:
+  allow_implicit_invocation: true

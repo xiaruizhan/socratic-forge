@@ -1,0 +1,6 @@
+interface:
+  display_name: "Hypothesis-Driven Reasoning"
+  short_description: "Test uncertainty scientifically"
+  default_prompt: "Use $hypothesis-driven-reasoning to generate testable hypotheses and choose the next evidence-gathering step."
+policy:
+  allow_implicit_invocation: true

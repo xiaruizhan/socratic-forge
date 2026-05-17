@@ -1,0 +1,11 @@
+{
+  "name": "quantum_measurement_beginner",
+  "turns": 8,
+  "modes": ["baseline", "verbose", "socratic_forge"],
+  "task_file": "task.md",
+  "rubric_file": "rubric.md",
+  "post_test_file": "post_test.md",
+  "learner_prompt_file": "prompts/learner_simulator.md",
+  "judge_prompt_file": "prompts/judge.md",
+  "initial_user_request": "I am trying to understand quantum measurement. I know some linear algebra, but I keep hearing that observation collapses the wavefunction. Help me understand what that actually means without turning it into vague mysticism."
+}

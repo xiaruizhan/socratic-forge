@@ -1,0 +1,11 @@
+{
+  "name": "ml_sentiment_analysis_beginner",
+  "turns": 8,
+  "modes": ["baseline", "verbose", "socratic_forge"],
+  "task_file": "task.md",
+  "rubric_file": "rubric.md",
+  "post_test_file": "post_test.md",
+  "learner_prompt_file": "prompts/learner_simulator.md",
+  "judge_prompt_file": "prompts/judge.md",
+  "initial_user_request": "I want to use a transformer for sentiment analysis on product reviews, but I do not really understand machine learning. Help me build a first prototype and understand what decisions matter."
+}
